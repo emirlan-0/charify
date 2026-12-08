@@ -1,17 +1,15 @@
 # Charify
 
-Прототип благотворительной платформы, где у сбора есть история после пожертвования. Донор может открыть цель и следить за обновлениями, а организатор — приложить отчёт и фотографии к тому же сбору.
+Charify is a fundraising platform prototype that explores what donors can learn after they contribute. Organizers can attach a progress report and photographs to the original campaign so that donors can follow its outcome.
 
-## Три участника одного сбора
-
-| Участник | Сценарий в прототипе |
+| Participant | Workflow in the prototype |
 | --- | --- |
-| Организатор | Создаёт карточку с целью сбора, редактирует её и добавляет отчёт. |
-| Донор | Выбирает сбор, открывает подробности, указывает сумму и просматривает историю демонстрационных пожертвований. |
-| Модератор | Работает с очередью сборов в отдельном разделе. |
+| Organizer | Create a campaign, set its goal, edit the details, and publish a report. |
+| Donor | Read about a campaign, enter a sample contribution, and review the donation history. |
+| Moderator | Review campaigns from a dedicated moderation screen. |
 
-## Как устроен прототип
+## Roles and data
 
-Экраны написаны на React и TypeScript. Маршруты учитывают роль участника. В проекте предусмотрена схема данных для Supabase, а для демонстрационных сценариев используются тестовые сборы. Платёжный сценарий в этом портфолио представлен как прототип.
+The React and TypeScript interface routes participants to screens for their roles. A Supabase schema defines user profiles and policies for reading and updating a user's own record. Sample campaigns and simulated contributions illustrate the donation flow.
 
-[К другим проектам](https://github.com/emirlan-0)
+[Back to the portfolio](https://github.com/emirlan-0)
